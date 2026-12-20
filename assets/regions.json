@@ -1,0 +1,176 @@
+[
+ {
+  "name": "DKI Jakarta",
+  "cities": [
+   {
+    "name": "Kota Adm. Jakarta Pusat",
+    "districts": [
+     {
+      "name": "Kemayoran",
+      "villages": [
+       {
+        "name": "Kemayoran",
+        "code": "31.71.03.1001"
+       }
+      ]
+     },
+     {
+      "name": "Gambir",
+      "villages": [
+       {
+        "name": "Gambir",
+        "code": "31.71.01.1001"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Kota Adm. Jakarta Barat",
+    "districts": [
+     {
+      "name": "Cengkareng",
+      "villages": [
+       {
+        "name": "Cengkareng Barat",
+        "code": "31.73.01.1001"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Kota Adm. Jakarta Selatan",
+    "districts": [
+     {
+      "name": "Tebet",
+      "villages": [
+       {
+        "name": "Tebet Timur",
+        "code": "31.74.01.1001"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Kota Adm. Jakarta Timur",
+    "districts": [
+     {
+      "name": "Matraman",
+      "villages": [
+       {
+        "name": "Pisangan Baru",
+        "code": "31.75.01.1001"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Kota Adm. Jakarta Utara",
+    "districts": [
+     {
+      "name": "Penjaringan",
+      "villages": [
+       {
+        "name": "Penjaringan",
+        "code": "31.72.01.1001"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Jawa Barat",
+  "cities": [
+   {
+    "name": "Kota Bandung",
+    "districts": [
+     {
+      "name": "Sukasari",
+      "villages": [
+       {
+        "name": "Sukarasa",
+        "code": "32.73.01.1001"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Kota Bogor",
+    "districts": [
+     {
+      "name": "Bogor Selatan",
+      "villages": [
+       {
+        "name": "Batu Tulis",
+        "code": "32.71.01.1001"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Jawa Tengah",
+  "cities": [
+   {
+    "name": "Kota Semarang",
+    "districts": [
+     {
+      "name": "Semarang Tengah",
+      "villages": [
+       {
+        "name": "Miroto",
+        "code": "33.74.01.1001"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Jawa Timur",
+  "cities": [
+   {
+    "name": "Kota Surabaya",
+    "districts": [
+     {
+      "name": "Karang Pilang",
+      "villages": [
+       {
+        "name": "Karang Pilang",
+        "code": "35.78.01.1001"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Banten",
+  "cities": [
+   {
+    "name": "Kota Tangerang",
+    "districts": [
+     {
+      "name": "Tangerang",
+      "villages": [
+       {
+        "name": "Sukarasa",
+        "code": "36.71.01.1001"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
